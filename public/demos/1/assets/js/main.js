@@ -76,14 +76,14 @@ document.addEventListener('DOMContentLoaded', () => {
           const params = new URLSearchParams();
           if (guestParam) params.set('to', guestParam);
           params.set('play', '1');
-          window.location.href = 'undangan.html?' + params.toString();
+          window.location.href = 'undangan?' + params.toString();
         }, 1500);
       } else {
         // Direct navigation fallback
         const params = new URLSearchParams();
         if (guestParam) params.set('to', guestParam);
         params.set('play', '1');
-        window.location.href = 'undangan.html?' + params.toString();
+        window.location.href = 'undangan?' + params.toString();
       }
     });
   }
