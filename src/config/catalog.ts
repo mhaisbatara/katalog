@@ -69,12 +69,12 @@ export const WHATSAPP_CONFIG = {
   // Template pesan umum dari header/tombol CTA umum
   generalMessage:
     "Halo Admin, saya tertarik untuk membuat undangan pernikahan digital. Mohon info data yang perlu saya kirimkan.",
-  // Template pesan otomatis saat memilih desain tertentu (sembunyikan link demo jika masih localhost)
+  // Template pesan otomatis saat memilih desain tertentu (tanpa link lokal/relatif)
   buildOrderMessage: (design: Pick<DesignItem, "name" | "demoUrl">) => {
-    const isLocalDemo = /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?/i.test(
-      design.demoUrl
-    );
-    return isLocalDemo
+    const isLocalOrRelative =
+      design.demoUrl.startsWith("/") ||
+      /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?/i.test(design.demoUrl);
+    return isLocalOrRelative
       ? `Halo Admin, saya tertarik dengan desain ${design.name}. Mohon info data yang perlu saya kirimkan.`
       : `Halo Admin, saya tertarik dengan desain ${design.name}. Demo: ${design.demoUrl}. Mohon info data yang perlu saya kirimkan.`;
   },
@@ -194,7 +194,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 179000,
     badge: "Terlaris",
     thumbnail: "/images/designs/undangan_digital_1.png",
-    demoUrl: "http://localhost:3001",
+    demoUrl: "/demos/1/index.html",
     description:
       "Undangan digital bernuansa Warm Earth Tone & Boho Botanical dengan ornamen line art elegan, animasi amplop 3D bersegel lilin, serta kelopak bunga yang berjatuhan lembut.",
     features: [
@@ -218,7 +218,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 199000,
     badge: "Terlaris",
     thumbnail: "/images/designs/undangan_digital_2.png",
-    demoUrl: "http://localhost:3002",
+    demoUrl: "/demos/2/index.html",
     description:
       "Undangan digital mobile-first bernuansa biru dusty slate dan bunga lavender romantis dengan sampul pembuka konfeti, foto mempelai full-screen, dan animasi transisi halus.",
     features: [
@@ -242,7 +242,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 185000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_3.png",
-    demoUrl: "http://localhost:3003",
+    demoUrl: "/demos/3/index.html",
     description:
       "Tema kertas kraft hangat dengan amplop bertali rami & segel lilin retak, pampas grass bergoyang, ornamen garis tulisan tangan, galeri masking tape, dan countdown tulisan tangan.",
     features: [
@@ -266,7 +266,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 239000,
     badge: "Terlaris",
     thumbnail: "/images/designs/undangan_digital_4.png",
-    demoUrl: "http://localhost:3004",
+    demoUrl: "/demos/4/index.html",
     description:
       "Nuansa royal ballroom emerald & emas dengan pintu ganda 3D pembuka, kilau shimmer sweep, partikel emas melayang, galeri coverflow 3D, serta flip clock emas.",
     features: [
@@ -290,7 +290,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 175000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_5.png",
-    demoUrl: "http://localhost:3005",
+    demoUrl: "/demos/5/index.html",
     description:
       "Lukisan cat air mawar & peony yang lembut romantis, dilengkapi kuncup mawar mekar di gate, kelopak bunga berjatuhan, galeri masonry mist-to-sharp, dan countdown ring progress.",
     features: [
@@ -313,7 +313,7 @@ const RAW_DESIGNS: DesignItem[] = [
     price: 119000,
     originalPrice: 155000,
     thumbnail: "/images/designs/undangan_digital_6.png",
-    demoUrl: "http://localhost:3006",
+    demoUrl: "/demos/6/index.html",
     description:
       "Bergaya majalah fashion modern hitam-putih dengan satu aksen merah tipis, pembuka layar terbelah vertikal, teks marquee berjalan, galeri B&W berubah berwarna, dan odometer countdown.",
     features: [
@@ -337,7 +337,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 220000,
     badge: "Terlaris",
     thumbnail: "/images/designs/undangan_digital_7.png",
-    demoUrl: "http://localhost:3007",
+    demoUrl: "/demos/7/index.html",
     description:
       "Nuansa keraton Jawa yang sakral dengan gapura batik pembuka, parallax motif kawung, ukiran sudut tumbuh, galeri tirai terbuka, medali countdown berputar, dan musik gamelan.",
     features: [
@@ -361,7 +361,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 210000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_8.png",
-    demoUrl: "http://localhost:3008",
+    demoUrl: "/demos/8/index.html",
     description:
       "Langit malam magis navy-indigo dengan bulan sabit naik menembus awan, bintang berkedip dan bintang jatuh, garis rasi bintang saat scroll, serta countdown cincin orbit planet.",
     features: [
@@ -384,7 +384,7 @@ const RAW_DESIGNS: DesignItem[] = [
     price: 129000,
     originalPrice: 169000,
     thumbnail: "/images/designs/undangan_digital_9.png",
-    demoUrl: "http://localhost:3009",
+    demoUrl: "/demos/9/index.html",
     description:
       "Tema pantai ceria teal-aqua & koral dengan ombak pasang surut pembuka, pembatas gelombang SVG bergerak, camar melintas, gelembung naik, galeri mengambang, dan countdown ripple.",
     features: [
@@ -408,7 +408,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 190000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_10.png",
-    demoUrl: "http://localhost:3010",
+    demoUrl: "/demos/10/index.html",
     description:
       "Nostalgia album foto film 35mm dengan aperture rana kamera + flash putih pembuka, efek film grain, teks mesin tik (typewriter), tumpukan polaroid swipe, dan LED timer retro.",
     features: [
@@ -432,7 +432,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 225000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_11.png",
-    demoUrl: "http://localhost:3011",
+    demoUrl: "/demos/11/index.html",
     description:
       "Kemewahan sutra gading champagne dengan gerbang tirai sutra terbelah & bros mutiara, aksen partikel mutiara lembut, bingkai oval sutra, dan kartu acara minimalis mewah.",
     features: [
@@ -456,7 +456,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 239000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_12.png",
-    demoUrl: "http://localhost:3012",
+    demoUrl: "/demos/12/index.html",
     description:
       "Kemegahan malam teater royal bernuansa beludru burgundy gelap dan rose-gold dengan gerbang lengkung mahkota segel, kelopak beludru melayang, dan countdown kartu teater.",
     features: [
@@ -480,7 +480,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 249000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_13.png",
-    demoUrl: "http://localhost:3013",
+    demoUrl: "/demos/13/index.html",
     description:
       "Desain glamor era klasik 1920-an dalam balutan hitam obsidian & emas geometris, menampilkan kipas sunburst Art Deco membelah, bingkai sudut bertingkat, dan countdown berlian.",
     features: [
@@ -504,7 +504,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 230000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_14.png",
-    demoUrl: "http://localhost:3014",
+    demoUrl: "/demos/14/index.html",
     description:
       "Keagungan istana biru safir malam berpadu kilau perak kristal es dengan pintu kaca terukir & sapuan cahaya perak pembuka, bintang kristal, dan countdown frosted glass.",
     features: [
@@ -528,7 +528,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 215000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_15.png",
-    demoUrl: "http://localhost:3015",
+    demoUrl: "/demos/15/index.html",
     description:
       "Estetika villa arsitektural terang dengan batu marmer Carrara, aksen olive sage menenangkan, segel plakat kuningan sikat pembuka, dan countdown pil marmer modern.",
     features: [
@@ -552,7 +552,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 255000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_16.png",
-    demoUrl: "http://localhost:3016",
+    demoUrl: "/demos/16/index.html",
     description:
       "Sentuhan high-fashion senja ungu amethyst dan emas champagne lembut dengan medallion geometris berputar di sampul, pendar cahaya aurora, serta countdown ring progres emas.",
     features: [
@@ -576,7 +576,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 215000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_17.png",
-    demoUrl: "http://localhost:3017",
+    demoUrl: "/demos/17/index.html",
     description:
       "Nuansa suci Masjid Nabawi bernuansa ivory hangat dan sage lembut dengan gerbang kubah lengkung, kaligrafi Arab Bismillahirrahmanirrahim (font Amiri), segel bintang delapan Rub el Hizb, serta countdown mihrab.",
     features: [
@@ -600,7 +600,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 230000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_18.png",
-    demoUrl: "http://localhost:3018",
+    demoUrl: "/demos/18/index.html",
     description:
       "Terinspirasi taman Al-Hambra Andalusia dalam balutan hijau zaitun hutan tua dan kuningan antik, menampilkan pintu kisi lipat 3D, daun zaitun melayang, serta countdown ubin zellige segi delapan.",
     features: [
@@ -624,7 +624,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 239000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_19.png",
-    demoUrl: "http://localhost:3019",
+    demoUrl: "/demos/19/index.html",
     description:
       "Keindahan malam syahdu di bawah sinar bulan sabit emas dan langit biru masjid malam, lengkap dengan lentera bulan berayun lembut, bintang berkedip, dan countdown orbit sabit.",
     features: [
@@ -648,7 +648,7 @@ const RAW_DESIGNS: DesignItem[] = [
     originalPrice: 209000,
     badge: "Baru",
     thumbnail: "/images/designs/undangan_digital_20.png",
-    demoUrl: "http://localhost:3020",
+    demoUrl: "/demos/20/index.html",
     description:
       "Desain Islami minimalis modern bernuansa pasir putih gurun Safa, travertine hangat, dan perunggu emas halus dengan gerbang kubah ganda serta doa Barakallahu laka yang menenangkan.",
     features: [
@@ -671,6 +671,9 @@ export const DESIGNS: DesignItem[] = RAW_DESIGNS.map((item) => ({
   thumbnail: item.thumbnail.startsWith("/")
     ? `${BASE_PATH}${item.thumbnail}`
     : item.thumbnail,
+  demoUrl: item.demoUrl.startsWith("/")
+    ? `${BASE_PATH}${item.demoUrl}`
+    : item.demoUrl,
 }));
 
 export function formatRupiah(amount: number): string {

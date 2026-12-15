@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poster Instagram Live Mockup HP | Afiana & Agus Wedding</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💍</text></svg>">
+  
+  <!-- Google Fonts: Editorial Serif, Script, & Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- html2canvas for High Resolution Image Export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <style>
+    :root {
+      --ui-bg: #14110f;
+      --ui-sidebar: #1e1916;
+      --ui-card: #2c2520;
+      --ui-accent: #d8b17b;
+      --ui-accent-hover: #e5c494;
+      --ui-border: rgba(216, 177, 123, 0.22);
+      --ui-text: #f5ede4;
+      --ui-text-muted: #a6988c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--ui-bg);
+      color: var(--ui-text);
+      display: flex;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ========================================================
+       SIDEBAR CONTROLS
+       ======================================================== */
+    .studio-sidebar {
+      width: 400px;
+      min-width: 350px;
+      background-color: var(--ui-sidebar);
+      border-right: 1px solid var(--ui-border);
+      padding: 1.5rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.3rem;
+      height: 100vh;
+      overflow-y: auto;
+      z-index: 25;
+      scrollbar-width: thin;
+      scrollbar-color: var(--ui-accent) var(--ui-card);
+    }
+
+    .studio-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--ui-border);
+    }
+
+    .studio-brand-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, #d8b17b, #9e7b4a);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: #1a1614;
+      box-shadow: 0 4px 14px rgba(216, 177, 123, 0.35);
+    }
+
+    .studio-brand-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .studio-brand-sub {
+      font-size: 0.75rem;
+      color: var(--ui-accent);
+      letter-spacing: 0.5px;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .control-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--ui-accent);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .btn-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+    }
+
+    .btn-toggle {
+      background: var(--ui-card);
+      border: 1px solid var(--ui-border);
+      color: var(--ui-text);
+      padding: 0.65rem 0.4rem;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.25rem;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .btn-toggle:hover {
+      background: rgba(216, 177, 123, 0.15);
+      border-color: var(--ui-accent);
+    }
+
+    .btn-toggle.active {
+      background: linear-gradient(135deg, #d8b17b, #b38b55);
+      color: #1a1511;
+      border-color: #ffd89e;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(216, 177, 123, 0.3);
+    }
+
+    .btn-toggle svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    .screen-mode-selector {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .btn-screen-mode {
+      background: var(--ui-card);
+      border: 1px solid var(--ui-border);
+      color: var(--ui-text);
+      padding: 0.7rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      transition: all 0.2s ease;
+      text-align: left;
+    }
+
+    .btn-screen-mode:hover {
+      background: rgba(216, 177, 123, 0.15);
+      border-color: var(--ui-accent);
+    }
+
+    .btn-screen-mode.active {
+      background: rgba(216, 177, 123, 0.22);
+      border-color: var(--ui-accent);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .btn-screen-mode.active::before {
+      content: '✓';
+      color: var(--ui-accent);
+      font-weight: bold;
+    }
+
+    .form-input, .form-textarea {
+      width: 100%;
+      background: var(--ui-card);
+      border: 1px solid var(--ui-border);
+      color: #fff;
+      padding: 0.55rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-input:focus, .form-textarea:focus {
+      border-color: var(--ui-accent);
+      box-shadow: 0 0 0 2px rgba(216, 177, 123, 0.2);
+    }
+
+    .range-control {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .range-control input[type="range"] {
+      flex: 1;
+      accent-color: var(--ui-accent);
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.82rem;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-row input {
+      accent-color: var(--ui-accent);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    /* Action Buttons */
+    .action-buttons {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--ui-border);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #d8b17b, #a57e49);
+      color: #1a1613;
+      border: none;
+      padding: 0.85rem 1.2rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      transition: all 0.2s;
+      box-shadow: 0 4px 16px rgba(216, 177, 123, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #e4be87, #b88e57);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(216, 177, 123, 0.45);
+    }
+
+    .btn-secondary {
+      background: var(--ui-card);
+      border: 1px solid var(--ui-border);
+      color: var(--ui-text);
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(216, 177, 123, 0.15);
+      border-color: var(--ui-accent);
+      color: #fff;
+    }
+
+    /* ========================================================
+       PREVIEW STAGE CANVAS
+       ======================================================== */
+    .studio-stage {
+      flex: 1;
+      height: 100vh;
+      overflow: auto;
+      background: radial-gradient(circle at center, #26201b 0%, #0e0c0a 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1.5rem 5rem;
+      position: relative;
+    }
+
+    .stage-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 960px;
+      margin-bottom: 1.5rem;
+      background: rgba(30, 25, 22, 0.85);
+      backdrop-filter: blur(8px);
+      padding: 0.65rem 1.25rem;
+      border-radius: 12px;
+      border: 1px solid var(--ui-border);
+      font-size: 0.85rem;
+    }
+
+    .stage-info {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .badge-pill {
+      background: rgba(216, 177, 123, 0.2);
+      color: var(--ui-accent);
+      padding: 0.25rem 0.65rem;
+      border-radius: 99px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .zoom-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-icon {
+      background: var(--ui-card);
+      border: 1px solid var(--ui-border);
+      color: var(--ui-text);
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-icon:hover {
+      border-color: var(--ui-accent);
+      color: var(--ui-accent);
+    }
+
+    /* POSTER WRAPPER SCALED */
+    .poster-scale-wrapper {
+      transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+      transform-origin: top center;
+      margin-bottom: 3rem;
+      filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.75));
+    }
+
+    /* ========================================================
+       POSTER ACTUAL CANVAS (1080px BASE RESOLUTION FOR IG)
+       ======================================================== */
+    #posterCanvas {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+      background-color: #120f0e;
+      color: #ffffff;
+      user-select: none;
+    }
+
+    /* Dimensions */
+    .ratio-4-5 {
+      width: 1080px;
+      height: 1350px;
+    }
+
+    .ratio-9-16 {
+      width: 1080px;
+      height: 1920px;
+    }
+
+    .ratio-1-1 {
+      width: 1080px;
+      height: 1080px;
+    }
+
+    /* Background Prewedding Photo & Gradient Vignette */
+    .poster-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 1;
+      transition: opacity 0.3s;
+    }
+
+    .poster-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg, 
+        rgba(15, 12, 10, 0.88) 0%, 
+        rgba(15, 12, 10, 0.72) 42%, 
+        rgba(15, 12, 10, 0.35) 75%,
+        rgba(15, 12, 10, 0.15) 100%
+      );
+      z-index: 2;
+      transition: opacity 0.3s;
+    }
+
+    /* ========================================================
+       POSTER CONTENT GRID (2 COLUMNS: LEFT TEXT, RIGHT PHONE)
+       ======================================================== */
+    .poster-grid {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      padding: 95px 65px 75px 85px;
+      align-items: center;
+      gap: 30px;
+    }
+
+    /* Ratio 9:16 adjustments */
+    .ratio-9-16 .poster-grid {
+      padding: 130px 65px 95px 85px;
+    }
+
+    /* Ratio 1:1 adjustments */
+    .ratio-1-1 .poster-grid {
+      padding: 60px 45px 50px 55px;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    /* LEFT EDITORIAL COLUMN */
+    .poster-left-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      text-align: left;
+      z-index: 8;
+    }
+
+    .poster-main-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+      color: #ffffff;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
+      margin-bottom: 2.2rem;
+    }
+
+    .poster-tagline {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 28px;
+      line-height: 1.45;
+      color: #e5ded7;
+      font-weight: 300;
+      max-width: 440px;
+      margin-bottom: 3.5rem;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .poster-tagline strong {
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .poster-names-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-top: auto;
+      margin-bottom: 2rem;
+    }
+
+    .poster-names-title {
+      font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+      font-size: 78px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      line-height: 0.95;
+      color: #ffffff;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.75);
+    }
+
+    .poster-names-amp {
+      font-family: 'Great Vibes', cursive;
+      font-size: 82px;
+      font-weight: normal;
+      color: var(--ui-accent);
+      line-height: 0.75;
+      margin: 10px 0 6px 15px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .poster-vendor-badge {
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      color: rgba(255, 255, 255, 0.65);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .poster-vendor-badge::before {
+      content: '';
+      display: inline-block;
+      width: 28px;
+      height: 1.5px;
+      background: var(--ui-accent);
+    }
+
+    /* RIGHT COLUMN: SMARTPHONE 3D MOCKUP */
+    .poster-right-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      position: relative;
+    }
+
+    .phone-mockup-wrapper {
+      position: relative;
+      width: 405px;
+      height: 860px;
+      /* Subtle 3D tilt exactly like reference image */
+      transform: rotate(-3.5deg) scale(1);
+      transform-origin: center center;
+      filter: drop-shadow(-20px 28px 45px rgba(0, 0, 0, 0.75));
+      transition: transform 0.3s ease;
+    }
+
+    .ratio-9-16 .phone-mockup-wrapper {
+      width: 440px;
+      height: 940px;
+      transform: rotate(-3deg) scale(1);
+    }
+
+    .ratio-1-1 .phone-mockup-wrapper {
+      width: 350px;
+      height: 740px;
+      transform: rotate(-2.5deg) scale(0.85);
+    }
+
+    /* Phone Hardware Body */
+    .phone-hardware {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      border: 11px solid #f6f6f6;
+      border-radius: 54px;
+      overflow: hidden;
+      box-shadow: 
+        inset 0 0 0 2px #d4d4d4,
+        0 0 0 1px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Dynamic Island at Top */
+    .phone-island-wrapper {
+      position: absolute;
+      top: 12px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      z-index: 50;
+      pointer-events: none;
+    }
+
+    .phone-dynamic-island {
+      width: 116px;
+      height: 28px;
+      background: #000;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 10px;
+    }
+
+    .phone-camera-lens {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #111a28;
+      box-shadow: inset 0 0 2px #3a4b64;
+    }
+
+    /* Status Bar */
+    .phone-status-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 44px;
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      z-index: 45;
+      pointer-events: none;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+    }
+
+    .phone-status-icons {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+    }
+
+    /* Phone Screen Inner Container */
+    .phone-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: #181412;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 1. MOCKUP SCREEN: BRIDE PROFILE (Exact Match to Reference Kezia/Afiana) */
+    .screen-profile-view {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 30px 24px 60px;
+      text-align: center;
+    }
+
+    .screen-profile-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      z-index: 1;
+    }
+
+    .screen-profile-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg, 
+        rgba(0, 0, 0, 0.25) 0%, 
+        transparent 35%,
+        rgba(20, 16, 14, 0.85) 68%, 
+        rgba(20, 16, 14, 0.98) 100%
+      );
+      z-index: 2;
+    }
+
+    .screen-profile-content {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .screen-script-name {
+      font-family: 'Great Vibes', 'Alex Brush', cursive;
+      font-size: 52px;
+      color: #ffffff;
+      line-height: 1.1;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .screen-full-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.5px;
+      margin-bottom: 2px;
+    }
+
+    .screen-parents-text {
+      font-size: 13px;
+      color: #c8beb5;
+      line-height: 1.35;
+      max-width: 280px;
+      margin-bottom: 10px;
+    }
+
+    .screen-ig-pill {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 5px 14px;
+      border-radius: 99px;
+      font-size: 12px;
+      color: #ffffff;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .screen-swipe-up {
+      font-size: 11px;
+      color: #a89f97;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      margin-top: 4px;
+    }
+
+    .screen-swipe-up svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* 2. MOCKUP SCREEN: LIVE IFRAME VIEW */
+    .screen-iframe-view {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      z-index: 5;
+      display: none;
+      background: #f8f5f0;
+    }
+
+    /* Floating Music Disc inside Phone */
+    .phone-music-disc {
+      position: absolute;
+      bottom: 68px;
+      left: 18px;
+      width: 38px;
+      height: 38px;
+      background: #111;
+      border: 2px solid rgba(216, 177, 123, 0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 40;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      animation: spinDisc 4s linear infinite;
+    }
+
+    @keyframes spinDisc {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .phone-music-disc svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--ui-accent);
+    }
+
+    /* Bottom Safari Address Bar & Home Indicator */
+    .phone-safari-bar {
+      position: absolute;
+      bottom: 14px;
+      left: 0;
+      right: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      z-index: 45;
+      pointer-events: none;
+    }
+
+    .safari-pill {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      color: #1a1511;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 18px;
+      border-radius: 99px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      letter-spacing: 0.2px;
+    }
+
+    .phone-home-indicator {
+      width: 120px;
+      height: 4px;
+      background: #ffffff;
+      border-radius: 4px;
+      opacity: 0.8;
+    }
+
+    /* Bottom Audio Icon on Poster */
+    .poster-audio-btn {
+      position: absolute;
+      bottom: 45px;
+      right: 50px;
+      width: 44px;
+      height: 44px;
+      background: rgba(20, 16, 14, 0.75);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      z-index: 10;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Toast Notification */
+    .studio-toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #1e1916;
+      color: #fff;
+      border: 1px solid var(--ui-accent);
+      padding: 0.9rem 1.4rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 0.9rem;
+      z-index: 1000;
+      transform: translateY(150%);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+    }
+    .studio-toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Loading Overlay during export */
+    .export-loading {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 14, 12, 0.88);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 1.2rem;
+      z-index: 9999;
+    }
+    .export-loading.active {
+      display: flex;
+    }
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 4px solid rgba(216, 177, 123, 0.2);
+      border-top-color: var(--ui-accent);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulseLive {
+      0% { transform: scale(0.9); opacity: 0.7; }
+      50% { transform: scale(1.3); opacity: 1; }
+      100% { transform: scale(0.9); opacity: 0.7; }
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background: transparent !important;
+        display: block !important;
+      }
+      .studio-sidebar, .stage-topbar, .studio-toast, .export-loading {
+        display: none !important;
+      }
+      .studio-stage {
+        padding: 0 !important;
+        background: transparent !important;
+        display: block !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      .poster-scale-wrapper {
+        transform: none !important;
+        filter: none !important;
+        margin: 0 !important;
+      }
+      #posterCanvas {
+        box-shadow: none !important;
+        page-break-inside: avoid;
+        margin: 0 auto;
+      }
+      @page {
+        size: auto;
+        margin: 0mm;
+      }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      body {
+        flex-direction: column;
+      }
+      .studio-sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--ui-border);
+      }
+      .studio-stage {
+        height: auto;
+        padding: 1.5rem 0.5rem 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================
+       STUDIO SIDEBAR CONTROLLER
+       ======================================================== -->
+  <aside class="studio-sidebar">
+    <div class="studio-brand">
+      <div class="studio-brand-icon">📱</div>
+      <div>
+        <h1 class="studio-brand-title">Poster Instagram Studio</h1>
+        <p class="studio-brand-sub">Live Mockup HP • Afiana &amp; Agus</p>
+      </div>
+    </div>
+
+    <!-- 1. Format Instagram (Aspect Ratio) -->
+    <div class="control-group">
+      <label class="control-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v16H4V4zm2 2v12h12V6H6z"/></svg>
+        1. Format Ukuran Instagram
+      </label>
+      <div class="btn-grid-3">
+        <button type="button" class="btn-toggle active" data-ratio="4-5" id="btnRatioFeed">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14z"/></svg>
+          <span>Feed (4:5)</span>
+          <small style="opacity: 0.7; font-size: 9px;">1080×1350</small>
+        </button>
+        <button type="button" class="btn-toggle" data-ratio="9-16" id="btnRatioStory">
+          <svg viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+          <span>Story (9:16)</span>
+          <small style="opacity: 0.7; font-size: 9px;">1080×1920</small>
+        </button>
+        <button type="button" class="btn-toggle" data-ratio="1-1" id="btnRatioSquare">
+          <svg viewBox="0 0 24 24"><path d="M3 3v18h18V3H3zm16 16H5V5h14v14z"/></svg>
+          <span>Square (1:1)</span>
+          <small style="opacity: 0.7; font-size: 9px;">1080×1080</small>
+        </button>
+      </div>
+    </div>
+
+    <!-- 2. Konten Layar HP (Mockup Screen Switcher) -->
+    <div class="control-group">
+      <label class="control-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+        2. Tampilan Layar HP (Live Demo)
+      </label>
+      <div class="screen-mode-selector">
+        <button type="button" class="btn-screen-mode active" data-screen="demo" id="btnScreenDemo">
+          <span>🎬 Undangan Live Bergerak (Auto-Scroll)</span>
+        </button>
+        <button type="button" class="btn-screen-mode" data-screen="cover" id="btnScreenCover">
+          <span>💌 Live Sampul Web (Animasi Amplop 3D)</span>
+        </button>
+        <button type="button" class="btn-screen-mode" data-screen="invitation" id="btnScreenInvitation">
+          <span>📜 Live Undangan (Bebas Scroll)</span>
+        </button>
+        <button type="button" class="btn-screen-mode" data-screen="profile" id="btnScreenProfile">
+          <span>👰 Profil Mempelai (Sesuai Referensi)</span>
+        </button>
+      </div>
+      <div style="display: flex; gap: 0.5rem; margin-top: 4px;">
+        <button type="button" class="btn-toggle" style="flex: 1; padding: 0.5rem 0.3rem;" id="btnToggleScroll">
+          <span>⏸️ Jeda Gerakan</span>
+        </button>
+        <button type="button" class="btn-toggle" style="flex: 1; padding: 0.5rem 0.3rem;" id="btnResetScroll">
+          <span>🔄 Ulang dari Atas</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 3. Foto Background Poster -->
+    <div class="control-group">
+      <label class="control-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        3. Foto Background Poster
+      </label>
+      <div class="btn-grid-3">
+        <button type="button" class="btn-toggle active" data-bg="assets/images/gallery-1.jpg" id="btnBg1">
+          <span>Foto 1</span>
+          <small style="opacity: 0.7; font-size: 9px;">Prewedding</small>
+        </button>
+        <button type="button" class="btn-toggle" data-bg="assets/images/couple-main.jpg" id="btnBg2">
+          <span>Foto 2</span>
+          <small style="opacity: 0.7; font-size: 9px;">Arch Couple</small>
+        </button>
+        <button type="button" class="btn-toggle" data-bg="assets/images/gallery-2.jpg" id="btnBg3">
+          <span>Foto 3</span>
+          <small style="opacity: 0.7; font-size: 9px;">Outdoor</small>
+        </button>
+      </div>
+      <div class="range-control" style="margin-top: 6px;">
+        <span style="font-size: 11px; color: var(--ui-text-muted);">Gelap:</span>
+        <input type="range" id="sliderOverlay" min="20" max="95" value="70">
+        <span id="overlayValue" style="font-size: 11px; font-weight: bold; width: 32px;">70%</span>
+      </div>
+    </div>
+
+    <!-- 4. Kustomisasi Teks Poster -->
+    <div class="control-group">
+      <label class="control-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+        4. Teks Poster
+      </label>
+      <input type="text" id="inputHeading" class="form-input" value="Wedding Invitation" placeholder="Judul Utama">
+      <textarea id="inputTagline" class="form-textarea" rows="2" placeholder="Teks Tagline">Berikan kesan pertama yang megah lewat foto prewedding-mu.</textarea>
+      <input type="text" id="inputGroom" class="form-input" value="AFIANA" placeholder="Nama Pertama">
+      <input type="text" id="inputBride" class="form-input" value="AGUS" placeholder="Nama Kedua">
+      <input type="text" id="inputVendor" class="form-input" value="envelope.id" placeholder="Nama Brand / Vendor (Opsional)">
+    </div>
+
+    <!-- 5. Opsi Tambahan -->
+    <div class="control-group">
+      <label class="control-label">5. Opsi Tambahan</label>
+      <label class="checkbox-row">
+        <input type="checkbox" id="checkTilt" checked>
+        <span>Efek Miring HP 3D (-3.5°)</span>
+      </label>
+      <label class="checkbox-row">
+        <input type="checkbox" id="checkAudioBtn" checked>
+        <span>Tampilkan Ikon Audio Instagram</span>
+      </label>
+      <label class="checkbox-row">
+        <input type="checkbox" id="checkVendor" checked>
+        <span>Tampilkan Branding Brand/Vendor</span>
+      </label>
+    </div>
+
+    <!-- 6. Tombol Aksi Ekspor -->
+    <div class="action-buttons">
+      <!-- Direct MP4 Video Download -->
+      <a href="poster_instagram_afiana_agus.mp4" download="poster_instagram_afiana_agus.mp4" class="btn-primary" style="background: linear-gradient(135deg, #27ae60, #2ecc71); color: #fff; text-decoration: none;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+        <span>Download Video MP4 (Siap Upload IG!)</span>
+      </a>
+      <button type="button" class="btn-secondary" id="btnOpenVideoModal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <span>▶️ Tonton Video Jadi (Live Demo 14s)</span>
+      </button>
+      <button type="button" class="btn-primary" id="btnDownloadPNG">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+        <span>Download Gambar Layar Ini (PNG HD)</span>
+      </button>
+
+      <!-- Paket Download Foto HD Siap Upload -->
+      <div style="background: rgba(216, 177, 123, 0.08); border: 1px solid var(--ui-border); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px;">
+        <span style="font-size: 11px; font-weight: 700; color: var(--ui-accent); text-transform: uppercase; letter-spacing: 0.5px;">📸 Koleksi Foto Poster HD (Siap Upload):</span>
+        <a href="poster_ig_feed_profile.jpg" download="poster_ig_feed_profile.jpg" class="btn-toggle" style="padding: 7px 10px; text-align: left; display: flex; flex-direction: row; justify-content: space-between; text-decoration: none; align-items: center;">
+          <span>🖼️ <strong>Feed (4:5)</strong> • Profil Kezia/Afiana</span>
+          <small style="color: var(--ui-accent);">JPG HD</small>
+        </a>
+        <a href="poster_ig_feed_cover.jpg" download="poster_ig_feed_cover.jpg" class="btn-toggle" style="padding: 7px 10px; text-align: left; display: flex; flex-direction: row; justify-content: space-between; text-decoration: none; align-items: center;">
+          <span>💌 <strong>Feed (4:5)</strong> • Sampul Undangan Asli</span>
+          <small style="color: var(--ui-accent);">JPG HD</small>
+        </a>
+        <a href="poster_ig_feed_arch_couple.jpg" download="poster_ig_feed_arch_couple.jpg" class="btn-toggle" style="padding: 7px 10px; text-align: left; display: flex; flex-direction: row; justify-content: space-between; text-decoration: none; align-items: center;">
+          <span>💍 <strong>Feed (4:5)</strong> • Arch Frame Berdua</span>
+          <small style="color: var(--ui-accent);">JPG HD</small>
+        </a>
+        <a href="poster_ig_story_profile.jpg" download="poster_ig_story_profile.jpg" class="btn-toggle" style="padding: 7px 10px; text-align: left; display: flex; flex-direction: row; justify-content: space-between; text-decoration: none; align-items: center;">
+          <span>📱 <strong>Story (9:16)</strong> • IG Story &amp; Reels</span>
+          <small style="color: var(--ui-accent);">JPG HD</small>
+        </a>
+        <a href="poster_ig_square_profile.jpg" download="poster_ig_square_profile.jpg" class="btn-toggle" style="padding: 7px 10px; text-align: left; display: flex; flex-direction: row; justify-content: space-between; text-decoration: none; align-items: center;">
+          <span>⏹️ <strong>Square (1:1)</strong> • Feed Grid Persegi</span>
+          <small style="color: var(--ui-accent);">JPG HD</small>
+        </a>
+      </div>
+      <button type="button" class="btn-secondary" id="btnDownloadJPG">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+        <span>Download Poster (JPG)</span>
+      </button>
+      <button type="button" class="btn-secondary" id="btnPrintPoster">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+        <span>Cetak / Simpan PDF (Ctrl+P)</span>
+      </button>
+      <a href="undangan.html" target="_blank" class="btn-secondary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+        <span>Buka Web Undangan</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ========================================================
+       PREVIEW STAGE
+       ======================================================== -->
+  <main class="studio-stage">
+    
+    <!-- Topbar info & zoom controls -->
+    <div class="stage-topbar">
+      <div class="stage-info">
+        <span class="badge-pill" id="badgeDimensions">1080 × 1350 px (4:5 Feed)</span>
+        <span class="badge-pill" style="background: rgba(46, 204, 113, 0.18); color: #2ecc71; border: 1px solid rgba(46, 204, 113, 0.35); display: flex; align-items: center; gap: 6px;">
+          <span style="width: 7px; height: 7px; border-radius: 50%; background: #2ecc71; animation: pulseLive 1.4s infinite; display: inline-block;"></span>
+          LIVE DEMO BERGERAK
+        </span>
+      </div>
+      <div class="zoom-controls">
+        <span style="font-size: 0.75rem; color: var(--ui-text-muted);">Zoom:</span>
+        <button type="button" class="btn-icon" id="btnZoomOut" title="Perkecil">−</button>
+        <span id="zoomLevelDisplay" style="font-size: 0.8rem; font-weight: 600; min-width: 40px; text-align: center;">55%</span>
+        <button type="button" class="btn-icon" id="btnZoomIn" title="Perbesar">+</button>
+        <button type="button" class="btn-icon" id="btnZoomFit" title="Pas di Layar" style="width: auto; padding: 0 8px; font-size: 0.75rem;">Fit</button>
+      </div>
+    </div>
+
+    <!-- SCALED POSTER CONTAINER -->
+    <div class="poster-scale-wrapper" id="posterScaleWrapper">
+      
+      <!-- ACTUAL POSTER CANVAS ELEMENT (1080px BASE) -->
+      <article id="posterCanvas" class="ratio-4-5">
+        
+        <!-- Background Couple Pre-Wedding Photo -->
+        <img src="assets/images/gallery-1.jpg" alt="Prewedding Background" class="poster-bg-img" id="posterBgImg">
+        <div class="poster-bg-overlay" id="posterBgOverlay"></div>
+
+        <!-- POSTER GRID -->
+        <div class="poster-grid">
+          
+          <!-- LEFT EDITORIAL CONTENT -->
+          <div class="poster-left-col">
+            <!-- Header Title -->
+            <h1 class="poster-main-title" id="displayHeading">Wedding Invitation</h1>
+
+            <!-- Tagline Copy -->
+            <p class="poster-tagline" id="displayTagline">
+              Berikan <strong>kesan pertama</strong> yang <strong>megah</strong> lewat foto <strong>prewedding</strong>-mu.
+            </p>
+
+            <!-- Couple Big Editorial Names -->
+            <div class="poster-names-block">
+              <span class="poster-names-title" id="displayGroom">AFIANA</span>
+              <span class="poster-names-amp">&amp;</span>
+              <span class="poster-names-title" id="displayBride">AGUS</span>
+
+              <div class="poster-vendor-badge" id="displayVendorBadge">
+                <span id="displayVendorText">envelope.id</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT SMARTPHONE 3D MOCKUP -->
+          <div class="poster-right-col">
+            <div class="phone-mockup-wrapper" id="phoneWrapper">
+              
+              <!-- Phone Hardware Frame -->
+              <div class="phone-hardware">
+                
+                <!-- Dynamic Island -->
+                <div class="phone-island-wrapper">
+                  <div class="phone-dynamic-island">
+                    <div class="phone-camera-lens"></div>
+                  </div>
+                </div>
+
+                <!-- Status Bar -->
+                <div class="phone-status-bar">
+                  <span>11.49</span>
+                  <div class="phone-status-icons">
+                    <span>5G</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.22 19.64 10.56 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9z"/></svg>
+                    <span>94%</span>
+                  </div>
+                </div>
+
+                <!-- PHONE SCREEN CONTENT -->
+                <div class="phone-screen" id="phoneScreen">
+                  
+                  <!-- 1. LIVE INTERACTIVE IFRAME VIEW (Default: Actively Auto-Scrolling!) -->
+                  <iframe src="undangan.html?demo=1" class="screen-iframe-view" id="screenIframeView" title="Live Invitation Demo" style="display: block;"></iframe>
+
+                  <!-- 2. MOCKUP VIEW: BRIDE PROFILE (Exact Match to Kezia / Afiana in Reference) -->
+                  <div class="screen-profile-view" id="screenProfileView" style="display: none;">
+                    <img src="assets/images/bride-photo.jpg" alt="Afiana Putri" class="screen-profile-bg">
+                    <div class="screen-profile-gradient"></div>
+
+                    <div class="screen-profile-content">
+                      <div class="screen-script-name">Afiana</div>
+                      <div class="screen-full-name">Afiana Putri, S.Farm.</div>
+                      <div class="screen-parents-text">
+                        Putri pertama dari<br>
+                        Bpk. H. Suharjo &amp; Ibu Hj. Nurhayati
+                      </div>
+                      <div class="screen-ig-pill">
+                        <svg width="11" height="11" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        <span>@afianaputri</span>
+                      </div>
+                      <div class="screen-swipe-up">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+                        <span>Swipe up</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Floating Music Disc at Bottom Left of Screen -->
+                  <div class="phone-music-disc">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+                  </div>
+
+                  <!-- Bottom Safari URL Bar & Home Indicator -->
+                  <div class="phone-safari-bar">
+                    <div class="safari-pill">
+                      <svg width="10" height="10" fill="currentColor" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                      <span>wp.envelope.id — Pribadi</span>
+                    </div>
+                    <div class="phone-home-indicator"></div>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Audio Indicator Button on Poster -->
+        <div class="poster-audio-btn" id="displayAudioBtn">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Video Preview Modal -->
+  <div id="videoModal" style="display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.88); backdrop-filter: blur(8px); z-index: 1000; align-items: center; justify-content: center; flex-direction: column; padding: 20px;">
+    <div style="position: relative; max-width: 480px; width: 100%; display: flex; flex-direction: column; align-items: center;">
+      <button type="button" id="btnCloseVideoModal" style="position: absolute; top: -45px; right: 0; background: rgba(255, 255, 255, 0.2); border: 1px solid rgba(255, 255, 255, 0.4); color: #fff; border-radius: 50%; width: 36px; height: 36px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center;">✕</button>
+      <video id="modalVideoPlayer" src="poster_instagram_afiana_agus.mp4" controls autoplay loop playsinline style="width: 100%; border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,0.8); border: 1px solid rgba(216, 177, 123, 0.4);"></video>
+      <div style="display: flex; gap: 12px; margin-top: 16px; width: 100%;">
+        <a href="poster_instagram_afiana_agus.mp4" download="poster_instagram_afiana_agus.mp4" class="btn-primary" style="flex: 1; text-decoration: none; justify-content: center;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          <span>Download Video Ini (MP4)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Loading Overlay -->
+  <div class="export-loading" id="exportLoading">
+    <div class="spinner"></div>
+    <p style="color: #fff; font-size: 1.1rem; font-weight: 600;">Sedang Merender Poster Resolusi Tinggi...</p>
+    <p style="color: var(--ui-accent); font-size: 0.85rem;">Format HD tajam siap untuk diunggah ke Instagram.</p>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="studio-toast" id="studioToast">
+    <span style="font-size: 1.3rem;">✨</span>
+    <span id="toastMessage">Poster berhasil diunduh!</span>
+  </div>
+
+  <!-- ========================================================
+       STUDIO INTERACTION JAVASCRIPT
+       ======================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const posterCanvas = document.getElementById('posterCanvas');
+      const posterScaleWrapper = document.getElementById('posterScaleWrapper');
+      const zoomLevelDisplay = document.getElementById('zoomLevelDisplay');
+      const badgeDimensions = document.getElementById('badgeDimensions');
+      const exportLoading = document.getElementById('exportLoading');
+      const studioToast = document.getElementById('studioToast');
+      const toastMessage = document.getElementById('toastMessage');
+
+      const phoneWrapper = document.getElementById('phoneWrapper');
+      const screenProfileView = document.getElementById('screenProfileView');
+      const screenIframeView = document.getElementById('screenIframeView');
+
+      let currentZoom = 0.52;
+      let currentRatio = '4-5'; // '4-5', '9-16', '1-1'
+      let currentScreenMode = 'demo'; // 'demo', 'cover', 'invitation', 'profile'
+
+      // ======================================================
+      // 1. ZOOM & SCALE RESPONSIVE SYSTEM
+      // ======================================================
+      function applyZoom(zoom) {
+        currentZoom = Math.max(0.2, Math.min(1.2, zoom));
+        posterScaleWrapper.style.transform = `scale(${currentZoom})`;
+        zoomLevelDisplay.textContent = `${Math.round(currentZoom * 100)}%`;
+      }
+
+      function autoFitZoom() {
+        const stage = document.querySelector('.studio-stage');
+        const stageHeight = stage.clientHeight - 130;
+        const stageWidth = stage.clientWidth - 50;
+        
+        let targetHeight = 1350;
+        let targetWidth = 1080;
+        if (currentRatio === '9-16') targetHeight = 1920;
+        if (currentRatio === '1-1') targetHeight = 1080;
+
+        const scaleH = stageHeight / targetHeight;
+        const scaleW = stageWidth / targetWidth;
+        const idealScale = Math.min(scaleH, scaleW, 0.65);
+        applyZoom(Math.max(0.25, idealScale));
+      }
+
+      autoFitZoom();
+      window.addEventListener('resize', autoFitZoom);
+
+      document.getElementById('btnZoomIn').addEventListener('click', () => applyZoom(currentZoom + 0.08));
+      document.getElementById('btnZoomOut').addEventListener('click', () => applyZoom(currentZoom - 0.08));
+      document.getElementById('btnZoomFit').addEventListener('click', autoFitZoom);
+
+      // ======================================================
+      // 2. RATIO / FORMAT SWITCHER (Feed 4:5, Story 9:16, Square 1:1)
+      // ======================================================
+      const ratioButtons = [
+        { btn: document.getElementById('btnRatioFeed'), ratio: '4-5', label: '1080 × 1350 px (4:5 Feed)' },
+        { btn: document.getElementById('btnRatioStory'), ratio: '9-16', label: '1080 × 1920 px (9:16 Story)' },
+        { btn: document.getElementById('btnRatioSquare'), ratio: '1-1', label: '1080 × 1080 px (1:1 Square)' }
+      ];
+
+      ratioButtons.forEach(({ btn, ratio, label }) => {
+        btn.addEventListener('click', () => {
+          ratioButtons.forEach(item => item.btn.classList.remove('active'));
+          btn.classList.add('active');
+
+          posterCanvas.classList.remove('ratio-4-5', 'ratio-9-16', 'ratio-1-1');
+          posterCanvas.classList.add(`ratio-${ratio}`);
+          currentRatio = ratio;
+          badgeDimensions.textContent = label;
+
+          autoFitZoom();
+          showToast(`Format diubah ke ${label}`);
+        });
+      });
+
+      // ======================================================
+      // 3. SCREEN MODE SWITCHER (Live Demo Auto-Scroll vs Cover vs Invitation vs Profile)
+      // ======================================================
+      const screenButtons = [
+        { btn: document.getElementById('btnScreenDemo'), mode: 'demo' },
+        { btn: document.getElementById('btnScreenCover'), mode: 'cover' },
+        { btn: document.getElementById('btnScreenInvitation'), mode: 'invitation' },
+        { btn: document.getElementById('btnScreenProfile'), mode: 'profile' }
+      ];
+
+      screenButtons.forEach(({ btn, mode }) => {
+        if (!btn) return;
+        btn.addEventListener('click', () => {
+          screenButtons.forEach(item => item.btn && item.btn.classList.remove('active'));
+          btn.classList.add('active');
+          currentScreenMode = mode;
+
+          if (mode === 'demo') {
+            screenProfileView.style.display = 'none';
+            screenIframeView.style.display = 'block';
+            screenIframeView.src = 'undangan.html?demo=1';
+            showToast('Layar HP: Live Undangan Bergerak (Auto-Scroll Aktif)');
+          } else if (mode === 'cover') {
+            screenProfileView.style.display = 'none';
+            screenIframeView.style.display = 'block';
+            screenIframeView.src = 'index.html';
+            showToast('Layar HP: Live Sampul (Bisa Klik Buka Undangan)');
+          } else if (mode === 'invitation') {
+            screenProfileView.style.display = 'none';
+            screenIframeView.style.display = 'block';
+            screenIframeView.src = 'undangan.html';
+            showToast('Layar HP: Live Undangan (Bebas Scroll Manual)');
+          } else if (mode === 'profile') {
+            screenProfileView.style.display = 'flex';
+            screenIframeView.style.display = 'none';
+            showToast('Layar HP: Mode Profil Mempelai (Sesuai Referensi Foto)');
+          }
+        });
+      });
+
+      // Quick Scroll Controls
+      let isAutoScrollRunning = true;
+      const btnToggleScroll = document.getElementById('btnToggleScroll');
+      const btnResetScroll = document.getElementById('btnResetScroll');
+
+      if (btnToggleScroll) {
+        btnToggleScroll.addEventListener('click', () => {
+          isAutoScrollRunning = !isAutoScrollRunning;
+          if (isAutoScrollRunning) {
+            btnToggleScroll.innerHTML = '<span>⏸️ Jeda Gerakan</span>';
+            screenIframeView.src = 'undangan.html?demo=1';
+            showToast('Gerakan auto-scroll dilanjutkan');
+          } else {
+            btnToggleScroll.innerHTML = '<span>▶️ Putar Gerakan</span>';
+            screenIframeView.src = 'undangan.html';
+            showToast('Gerakan auto-scroll dijeda');
+          }
+        });
+      }
+
+      if (btnResetScroll) {
+        btnResetScroll.addEventListener('click', () => {
+          screenIframeView.src = 'undangan.html?demo=1';
+          showToast('Undangan di-scroll ulang dari atas');
+        });
+      }
+
+      // ======================================================
+      // 4. BACKGROUND IMAGE SWITCHER & OVERLAY
+      // ======================================================
+      const bgButtons = [
+        { btn: document.getElementById('btnBg1'), img: 'assets/images/gallery-1.jpg' },
+        { btn: document.getElementById('btnBg2'), img: 'assets/images/couple-main.jpg' },
+        { btn: document.getElementById('btnBg3'), img: 'assets/images/gallery-2.jpg' }
+      ];
+      const posterBgImg = document.getElementById('posterBgImg');
+      const posterBgOverlay = document.getElementById('posterBgOverlay');
+      const sliderOverlay = document.getElementById('sliderOverlay');
+      const overlayValue = document.getElementById('overlayValue');
+
+      bgButtons.forEach(({ btn, img }) => {
+        btn.addEventListener('click', () => {
+          bgButtons.forEach(item => item.btn.classList.remove('active'));
+          btn.classList.add('active');
+          posterBgImg.src = img;
+          showToast('Background poster diperbarui');
+        });
+      });
+
+      sliderOverlay.addEventListener('input', (e) => {
+        const val = e.target.value;
+        overlayValue.textContent = `${val}%`;
+        const opacity = val / 100;
+        posterBgOverlay.style.background = `linear-gradient(90deg, rgba(15, 12, 10, ${Math.min(1, opacity + 0.15)}) 0%, rgba(15, 12, 10, ${opacity}) 42%, rgba(15, 12, 10, ${Math.max(0, opacity - 0.3)}) 75%, rgba(15, 12, 10, 0.1) 100%)`;
+      });
+
+      // ======================================================
+      // 5. LIVE TEXT BINDINGS
+      // ======================================================
+      const inputHeading = document.getElementById('inputHeading');
+      const inputTagline = document.getElementById('inputTagline');
+      const inputGroom = document.getElementById('inputGroom');
+      const inputBride = document.getElementById('inputBride');
+      const inputVendor = document.getElementById('inputVendor');
+
+      const displayHeading = document.getElementById('displayHeading');
+      const displayTagline = document.getElementById('displayTagline');
+      const displayGroom = document.getElementById('displayGroom');
+      const displayBride = document.getElementById('displayBride');
+      const displayVendorText = document.getElementById('displayVendorText');
+
+      inputHeading.addEventListener('input', (e) => {
+        displayHeading.textContent = e.target.value.trim() || 'Wedding Invitation';
+      });
+
+      inputTagline.addEventListener('input', (e) => {
+        const val = e.target.value.trim() || 'Berikan kesan pertama yang megah lewat foto prewedding-mu.';
+        displayTagline.innerHTML = val
+          .replace(/kesan pertama/gi, '<strong>kesan pertama</strong>')
+          .replace(/megah/gi, '<strong>megah</strong>')
+          .replace(/prewedding/gi, '<strong>prewedding</strong>')
+          .replace(/undangan digital/gi, '<strong>undangan digital</strong>');
+      });
+
+      inputGroom.addEventListener('input', (e) => {
+        displayGroom.textContent = e.target.value.trim() || 'AFIANA';
+      });
+
+      inputBride.addEventListener('input', (e) => {
+        displayBride.textContent = e.target.value.trim() || 'AGUS';
+      });
+
+      inputVendor.addEventListener('input', (e) => {
+        displayVendorText.textContent = e.target.value.trim() || 'envelope.id';
+      });
+
+      // ======================================================
+      // 6. TOGGLE OPTIONS (TILT, AUDIO, VENDOR)
+      // ======================================================
+      const checkTilt = document.getElementById('checkTilt');
+      const checkAudioBtn = document.getElementById('checkAudioBtn');
+      const checkVendor = document.getElementById('checkVendor');
+
+      const displayAudioBtn = document.getElementById('displayAudioBtn');
+      const displayVendorBadge = document.getElementById('displayVendorBadge');
+
+      checkTilt.addEventListener('change', (e) => {
+        phoneWrapper.style.transform = e.target.checked ? 'rotate(-3.5deg) scale(1)' : 'rotate(0deg) scale(1)';
+      });
+
+      checkAudioBtn.addEventListener('change', (e) => {
+        displayAudioBtn.style.display = e.target.checked ? 'flex' : 'none';
+      });
+
+      checkVendor.addEventListener('change', (e) => {
+        displayVendorBadge.style.display = e.target.checked ? 'flex' : 'none';
+      });
+
+      // ======================================================
+      // 7. TOAST HELPER
+      // ======================================================
+      let toastTimer = null;
+      function showToast(msg) {
+        toastMessage.textContent = msg;
+        studioToast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          studioToast.classList.remove('show');
+        }, 3200);
+      }
+
+      // ======================================================
+      // 8. HIGH RESOLUTION IMAGE DOWNLOAD EXPORT (PNG & JPG)
+      // ======================================================
+      async function exportPoster(format = 'png') {
+        exportLoading.classList.add('active');
+
+        // Temporarily reset zoom to scale(1) for flawless full-res capture
+        const prevTransform = posterScaleWrapper.style.transform;
+        posterScaleWrapper.style.transform = 'scale(1)';
+
+        // If in iframe mode, temporarily switch to profile view for rasterization so no blank iframe occurs
+        const wasIframe = (currentScreenMode !== 'profile');
+        if (wasIframe) {
+          screenProfileView.style.display = 'flex';
+          screenIframeView.style.display = 'none';
+        }
+
+        try {
+          await new Promise(r => setTimeout(r, 200));
+
+          const width = posterCanvas.offsetWidth;
+          const height = posterCanvas.offsetHeight;
+
+          if (typeof html2canvas === 'undefined') {
+            throw new Error('html2canvas belum dimuat.');
+          }
+
+          const canvas = await html2canvas(posterCanvas, {
+            scale: 2, // 2x gives 2160x2700 ultra HD export
+            useCORS: true,
+            allowTaint: true,
+            backgroundColor: null,
+            logging: false,
+            width: width,
+            height: height
+          });
+
+          // Restore transforms and screen mode
+          posterScaleWrapper.style.transform = prevTransform;
+          if (wasIframe) {
+            screenProfileView.style.display = 'none';
+            screenIframeView.style.display = 'block';
+          }
+
+          const mimeType = format === 'jpg' ? 'image/jpeg' : 'image/png';
+          const fileExt = format === 'jpg' ? 'jpg' : 'png';
+          const quality = format === 'jpg' ? 0.95 : 1.0;
+
+          const dataUrl = canvas.toDataURL(mimeType, quality);
+          
+          const link = document.createElement('a');
+          link.download = `poster-ig-live-mockup-${currentRatio}.${fileExt}`;
+          link.href = dataUrl;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+
+          showToast(`Poster Instagram berhasil diunduh (${fileExt.toUpperCase()} HD) 🎉`);
+        } catch (err) {
+          console.error('Export Error:', err);
+          posterScaleWrapper.style.transform = prevTransform;
+          if (wasIframe) {
+            screenProfileView.style.display = 'none';
+            screenIframeView.style.display = 'block';
+          }
+
+          alert(
+            "Tips Unduh Gambar:\n" +
+            "1. Jika membuka langsung via file:///, buka melalui web server Laragon: http://localhost/projek_undangan_digital/poster.html\n" +
+            "2. Atau tekan tombol 'Cetak / Simpan PDF (Ctrl+P)' untuk menyimpan poster dengan resolusi tinggi!"
+          );
+        } finally {
+          exportLoading.classList.remove('active');
+        }
+      }
+
+      document.getElementById('btnDownloadPNG').addEventListener('click', () => exportPoster('png'));
+      document.getElementById('btnDownloadJPG').addEventListener('click', () => exportPoster('jpg'));
+      document.getElementById('btnPrintPoster').addEventListener('click', () => window.print());
+
+      // ======================================================
+      // 8B. VIDEO PREVIEW MODAL HANDLERS
+      // ======================================================
+      const btnOpenVideoModal = document.getElementById('btnOpenVideoModal');
+      const btnCloseVideoModal = document.getElementById('btnCloseVideoModal');
+      const videoModal = document.getElementById('videoModal');
+      const modalVideoPlayer = document.getElementById('modalVideoPlayer');
+
+      if (btnOpenVideoModal && videoModal) {
+        btnOpenVideoModal.addEventListener('click', () => {
+          videoModal.style.display = 'flex';
+          if (modalVideoPlayer) {
+            modalVideoPlayer.currentTime = 0;
+            modalVideoPlayer.play().catch(() => {});
+          }
+        });
+      }
+
+      if (btnCloseVideoModal && videoModal) {
+        btnCloseVideoModal.addEventListener('click', () => {
+          videoModal.style.display = 'none';
+          if (modalVideoPlayer) modalVideoPlayer.pause();
+        });
+
+        videoModal.addEventListener('click', (e) => {
+          if (e.target === videoModal) {
+            videoModal.style.display = 'none';
+            if (modalVideoPlayer) modalVideoPlayer.pause();
+          }
+        });
+      }
+
+      // ======================================================
+      // 9. VIDEO SCREEN RECORDER (Capture moving poster as Video for Reels / Story)
+      // ======================================================
+      const btnRecordVideo = document.getElementById('btnRecordVideo');
+      let mediaRecorder = null;
+      let recordedChunks = [];
+
+      if (btnRecordVideo) {
+        btnRecordVideo.addEventListener('click', async () => {
+          if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) {
+            alert('Browser Anda tidak mendukung perekam layar langsung. Silakan gunakan shortcut Windows: Win + Shift + R atau Win + Alt + R untuk merekam video.');
+            return;
+          }
+
+          try {
+            const stream = await navigator.mediaDevices.getDisplayMedia({
+              video: { frameRate: 30 },
+              audio: false
+            });
+
+            recordedChunks = [];
+            const mimeType = MediaRecorder.isTypeSupported('video/mp4;codecs=avc1') 
+              ? 'video/mp4;codecs=avc1' 
+              : (MediaRecorder.isTypeSupported('video/webm;codecs=vp9') ? 'video/webm;codecs=vp9' : 'video/webm');
+
+            mediaRecorder = new MediaRecorder(stream, { mimeType });
+
+            mediaRecorder.ondataavailable = (e) => {
+              if (e.data && e.data.size > 0) recordedChunks.push(e.data);
+            };
+
+            mediaRecorder.onstop = () => {
+              const fileExt = mimeType.includes('mp4') ? 'mp4' : 'webm';
+              const blob = new Blob(recordedChunks, { type: mimeType });
+              const url = URL.createObjectURL(blob);
+              const link = document.createElement('a');
+              link.href = url;
+              link.download = `video-poster-ig-moving-${currentRatio}.${fileExt}`;
+              document.body.appendChild(link);
+              link.click();
+              document.body.removeChild(link);
+              URL.revokeObjectURL(url);
+              showToast(`Video poster berhasil disimpan (${fileExt.toUpperCase()}) 🎉`);
+            };
+
+            mediaRecorder.start();
+            btnRecordVideo.innerHTML = '<span>🔴 Sedang Merekam... (Klik Stop)</span>';
+            btnRecordVideo.style.background = '#c0392b';
+            showToast('Merekam poster bergerak! Tekan tombol "Stop Sharing" jika sudah cukup.');
+
+            stream.getVideoTracks()[0].onended = () => {
+              if (mediaRecorder && mediaRecorder.state === 'recording') {
+                mediaRecorder.stop();
+              }
+              btnRecordVideo.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg><span>Rekam Video Animasi (Reels/Story)</span>';
+              btnRecordVideo.style.background = 'linear-gradient(135deg, #e67e22, #d35400)';
+            };
+
+            // Auto stop after 12 seconds
+            setTimeout(() => {
+              if (mediaRecorder && mediaRecorder.state === 'recording') {
+                mediaRecorder.stop();
+                stream.getTracks().forEach(track => track.stop());
+                btnRecordVideo.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg><span>Rekam Video Animasi (Reels/Story)</span>';
+                btnRecordVideo.style.background = 'linear-gradient(135deg, #e67e22, #d35400)';
+              }
+            }, 12000);
+
+          } catch (err) {
+            console.warn('Perekaman dibatalkan:', err);
+          }
+        });
+      }
+
+    });
+  </script>
+</body>
+</html>
