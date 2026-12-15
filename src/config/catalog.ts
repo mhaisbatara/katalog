@@ -183,7 +183,9 @@ export const SORT_OPTIONS = [
  * Catatan: Saat ini demoUrl diarahkan ke port lokal (3001 & 3002) agar bisa langsung
  * dibuka tanpa setup virtual host Laragon. Ubah ke domain produksi / .test jika sudah siap.
  */
-export const DESIGNS: DesignItem[] = [
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+const RAW_DESIGNS: DesignItem[] = [
   {
     id: "undangan_digital_1",
     name: "Boho Botanical Earth",
@@ -663,6 +665,13 @@ export const DESIGNS: DesignItem[] = [
     createdAt: "2026-12-12",
   },
 ];
+
+export const DESIGNS: DesignItem[] = RAW_DESIGNS.map((item) => ({
+  ...item,
+  thumbnail: item.thumbnail.startsWith("/")
+    ? `${BASE_PATH}${item.thumbnail}`
+    : item.thumbnail,
+}));
 
 export function formatRupiah(amount: number): string {
   return new Intl.NumberFormat("id-ID", {
