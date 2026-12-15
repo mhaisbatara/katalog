@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #1e293b;
+  }
+}
+
+@keyframes heroSlideInNext {
+  0% {
+    transform: translate3d(100%, 0, 0) scale(0.92);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes heroSlideOutNext {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-40%, 0, 0) scale(0.88);
+    opacity: 0;
+  }
+}
+
+@keyframes heroSlideInPrev {
+  0% {
+    transform: translate3d(-100%, 0, 0) scale(0.92);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes heroSlideOutPrev {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(40%, 0, 0) scale(0.88);
+    opacity: 0;
+  }
+}
+
+@keyframes heroLabelPop {
+  0% {
+    transform: translate3d(0, 10px, 0) scale(0.96);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes heroPhoneFloat {
+  0%, 100% {
+    transform: translate3d(0, -4px, 0);
+  }
+  50% {
+    transform: translate3d(0, 4px, 0);
+  }
+}
+
+@keyframes heroDotProgress {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.animate-hero-in-next {
+  animation: heroSlideInNext 1.15s cubic-bezier(0.25, 1, 0.35, 1) forwards;
+}
+
+.animate-hero-out-next {
+  animation: heroSlideOutNext 1.15s cubic-bezier(0.25, 1, 0.35, 1) forwards;
+}
+
+.animate-hero-in-prev {
+  animation: heroSlideInPrev 1.15s cubic-bezier(0.25, 1, 0.35, 1) forwards;
+}
+
+.animate-hero-out-prev {
+  animation: heroSlideOutPrev 1.15s cubic-bezier(0.25, 1, 0.35, 1) forwards;
+}
+
+.animate-hero-label {
+  animation: heroLabelPop 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-float {
+  animation: heroPhoneFloat 4.5s ease-in-out infinite;
+}
+
+.animate-hero-progress {
+  transform-origin: left center;
+  animation: heroDotProgress 5s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-in-next,
+  .animate-hero-out-next,
+  .animate-hero-in-prev,
+  .animate-hero-out-prev,
+  .animate-hero-label,
+  .animate-hero-float,
+  .animate-hero-progress {
+    animation: none !important;
+  }
+}
