@@ -67,13 +67,13 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
               type="button"
               onClick={handlePrev}
               aria-label={`Lihat sebelumnya: ${leftPeekDesign.name}`}
-              className="absolute left-0 top-1/2 z-0 hidden h-[280px] w-[145px] -translate-x-5 -translate-y-1/2 -rotate-6 overflow-hidden rounded-[1.6rem] border-[4px] border-slate-700/80 bg-white opacity-60 shadow-lg transition-all duration-1000 hover:-translate-x-7 hover:opacity-85 sm:block"
+              className="absolute left-0 top-1/2 z-0 block h-[245px] w-[122px] translate-x-0.5 -translate-y-1/2 -rotate-6 overflow-hidden rounded-[1.4rem] border-[4px] border-slate-700/80 bg-white opacity-75 shadow-lg transition-all duration-1000 hover:opacity-90 sm:h-[280px] sm:w-[145px] sm:-translate-x-5 sm:rounded-[1.6rem] sm:opacity-60 sm:hover:-translate-x-7 sm:hover:opacity-85"
             >
               <Image
                 src={leftPeekDesign.thumbnail}
                 alt={leftPeekDesign.name}
                 fill
-                sizes="145px"
+                sizes="(max-width: 640px) 122px, 145px"
                 className="object-cover"
               />
             </button>
@@ -81,13 +81,13 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
               type="button"
               onClick={handleNext}
               aria-label={`Lihat berikutnya: ${rightPeekDesign.name}`}
-              className="absolute right-0 top-1/2 z-0 hidden h-[280px] w-[145px] translate-x-5 -translate-y-1/2 rotate-6 overflow-hidden rounded-[1.6rem] border-[4px] border-slate-700/80 bg-white opacity-60 shadow-lg transition-all duration-1000 hover:translate-x-7 hover:opacity-85 sm:block"
+              className="absolute right-0 top-1/2 z-0 block h-[245px] w-[122px] -translate-x-0.5 -translate-y-1/2 rotate-6 overflow-hidden rounded-[1.4rem] border-[4px] border-slate-700/80 bg-white opacity-75 shadow-lg transition-all duration-1000 hover:opacity-90 sm:h-[280px] sm:w-[145px] sm:translate-x-5 sm:rounded-[1.6rem] sm:opacity-60 sm:hover:translate-x-7 sm:hover:opacity-85"
             >
               <Image
                 src={rightPeekDesign.thumbnail}
                 alt={rightPeekDesign.name}
                 fill
-                sizes="145px"
+                sizes="(max-width: 640px) 122px, 145px"
                 className="object-cover"
               />
             </button>
@@ -101,7 +101,7 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
               type="button"
               onClick={handlePrev}
               aria-label="Desain sebelumnya"
-              className="absolute -left-2 top-1/2 z-30 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-700 shadow-lg transition-all hover:scale-105 hover:border-violet-300 hover:text-violet-700 active:scale-95"
+              className="absolute left-1 top-1/2 z-30 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-700 shadow-lg transition-all hover:scale-105 hover:border-violet-300 hover:text-violet-700 active:scale-95 sm:-left-2 sm:h-9 sm:w-9"
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
@@ -109,7 +109,7 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
               type="button"
               onClick={handleNext}
               aria-label="Desain berikutnya"
-              className="absolute -right-2 top-1/2 z-30 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-700 shadow-lg transition-all hover:scale-105 hover:border-violet-300 hover:text-violet-700 active:scale-95"
+              className="absolute right-1 top-1/2 z-30 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-700 shadow-lg transition-all hover:scale-105 hover:border-violet-300 hover:text-violet-700 active:scale-95 sm:-right-2 sm:h-9 sm:w-9"
             >
               <ChevronRight className="h-4 w-4" />
             </button>
@@ -118,7 +118,7 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
 
         {/* Main Floating Phone Frame with Directional Slide + Scale Animation */}
         <div className="animate-hero-float relative z-10 w-full">
-          <PhoneMockup className="relative max-w-[235px] sm:max-w-[255px]">
+          <PhoneMockup className="relative max-w-[215px] sm:max-w-[255px]">
             <a
               href={demoHref}
               target="_blank"
@@ -130,11 +130,10 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
               {prevIndex !== null && prevIndex !== activeIndex && (
                 <div
                   key={`out-${designs[prevIndex].id}-${activeIndex}`}
-                  className={`absolute inset-0 z-10 ${
-                    direction === "next"
+                  className={`absolute inset-0 z-10 ${direction === "next"
                       ? "animate-hero-out-next"
                       : "animate-hero-out-prev"
-                  }`}
+                    }`}
                 >
                   <Image
                     src={designs[prevIndex].thumbnail}
@@ -149,13 +148,12 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
               {/* Incoming / Active slide */}
               <div
                 key={`in-${activeDesign.id}-${activeIndex}`}
-                className={`absolute inset-0 z-20 ${
-                  prevIndex !== null
+                className={`absolute inset-0 z-20 ${prevIndex !== null
                     ? direction === "next"
                       ? "animate-hero-in-next"
                       : "animate-hero-in-prev"
                     : ""
-                }`}
+                  }`}
               >
                 <Image
                   src={activeDesign.thumbnail}
@@ -209,11 +207,10 @@ export default function HeroPhoneCarousel({ designs }: HeroPhoneCarouselProps) {
                     goTo(idx, idx >= activeIndex ? "next" : "prev")
                   }
                   aria-label={`Tampilkan ${item.name}`}
-                  className={`relative h-1.5 overflow-hidden rounded-full transition-all duration-300 ${
-                    isCurrent
+                  className={`relative h-1.5 overflow-hidden rounded-full transition-all duration-300 ${isCurrent
                       ? "w-7 bg-violet-200"
                       : "w-1.5 bg-slate-300 hover:bg-slate-400"
-                  }`}
+                    }`}
                 >
                   {isCurrent && !paused && (
                     <span
