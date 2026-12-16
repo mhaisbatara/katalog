@@ -58,7 +58,7 @@ export default function DesignDetailModal({
       aria-labelledby="modal-design-title"
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-t-3xl bg-white shadow-2xl sm:rounded-3xl"
+        className="relative flex max-h-[90dvh] w-full max-w-4xl flex-col overflow-hidden rounded-t-3xl bg-white shadow-2xl sm:rounded-3xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
@@ -66,15 +66,16 @@ export default function DesignDetailModal({
           type="button"
           onClick={onClose}
           aria-label="Tutup detail desain"
-          className="sticky top-3 z-30 float-right mr-3 mt-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition-colors hover:bg-slate-200 hover:text-slate-900 sm:absolute sm:right-4 sm:top-4 sm:m-0"
+          className="absolute right-3 top-3 z-30 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-slate-600 shadow-sm ring-1 ring-slate-200/80 backdrop-blur-sm transition-colors hover:bg-slate-100 hover:text-slate-900 sm:right-4 sm:top-4"
         >
           <X className="h-5 w-5" />
         </button>
 
-        <div className="grid grid-cols-1 gap-6 p-5 sm:p-8 md:grid-cols-12">
-          {/* Left Column: Live Invitation Iframe inside Phone Mockup */}
-          <div className="flex flex-col items-center justify-center rounded-2xl bg-gradient-to-b from-slate-100 to-violet-50/70 p-5 md:col-span-5">
-            <PhoneMockup className="max-w-[230px] sm:max-w-[250px]">
+        <div className="overflow-y-auto overscroll-contain p-4 pb-8 sm:p-8">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-12 md:gap-6">
+            {/* Left Column: Live Invitation Iframe inside Phone Mockup */}
+            <div className="flex flex-col items-center justify-center rounded-2xl bg-gradient-to-b from-slate-100 to-violet-50/70 p-4 sm:p-5 md:col-span-5">
+              <PhoneMockup className="mx-auto max-w-[210px] sm:max-w-[250px]">
               <iframe
                 src={personalizedDemoUrl}
                 title={`Live Demo ${design.name}`}
@@ -164,6 +165,7 @@ export default function DesignDetailModal({
                 {ORDER_FLOW_CONFIG.selectButtonText}
               </a>
             </div>
+          </div>
           </div>
         </div>
       </div>
