@@ -139,9 +139,9 @@ export const ORDER_FLOW_CONFIG = {
         "Tentu! Anda dapat memeriksa hasilnya terlebih dahulu dan mengajukan revisi teks, jadwal, atau lokasi sebelum undangan resmi dibagikan.",
     },
     {
-      question: "Bagaimana cara membagikan undangan dengan nama tamu berbeda?",
+      question: "Bagaimana cara membagikan undangan kepada tamu?",
       answer:
-        "Anda cukup menggunakan link undangan yang dikirimkan oleh admin, lalu ubah atau tambahkan nama tamu di bagian akhir link (contoh: .../?to=Budi+Santoso) sebelum dibagikan ke masing-masing tamu.",
+        "Setelah undangan selesai dibuat, admin akan mengirimkan link undangan yang sudah jadi. Anda cukup menyalin dan langsung membagikan link tersebut kepada tamu melalui WhatsApp atau media sosial.",
     },
   ] as FaqItem[],
 };
