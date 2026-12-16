@@ -28,10 +28,42 @@ const cormorantGaramond = Cormorant_Garamond({
   display: "swap",
 });
 
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://satukata-three.vercel.app";
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const OG_IMAGE_URL = `${SITE_URL}${BASE_PATH}/og-image.jpg`;
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: `${SITE_CONFIG.brandName} — ${SITE_CONFIG.brandTagline}`,
   description:
     "Katalog pilihan desain undangan pernikahan digital elegan, modern, dan responsif. Lihat demo langsung dan pesan mudah via WhatsApp.",
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: `${SITE_URL}${BASE_PATH}/`,
+    siteName: SITE_CONFIG.brandName,
+    title: `${SITE_CONFIG.brandName} — ${SITE_CONFIG.brandTagline}`,
+    description:
+      "Katalog pilihan desain undangan pernikahan digital elegan, modern, dan responsif. Terima undangan, baru bayar.",
+    images: [
+      {
+        url: OG_IMAGE_URL,
+        secureUrl: OG_IMAGE_URL,
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: `${SITE_CONFIG.brandName} — Katalog Undangan Pernikahan Digital`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_CONFIG.brandName} — ${SITE_CONFIG.brandTagline}`,
+    description:
+      "Katalog pilihan desain undangan pernikahan digital elegan, modern, dan responsif. Terima undangan, baru bayar.",
+    images: [OG_IMAGE_URL],
+  },
 };
 
 export default function RootLayout({
