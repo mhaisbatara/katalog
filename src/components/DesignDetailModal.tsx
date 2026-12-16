@@ -75,11 +75,11 @@ export default function DesignDetailModal({
           <div className="grid grid-cols-1 gap-5 md:grid-cols-12 md:gap-6">
             {/* Left Column: Live Invitation Iframe inside Phone Mockup */}
             <div className="flex flex-col items-center justify-center rounded-2xl bg-gradient-to-b from-slate-100 to-violet-50/70 p-4 sm:p-5 md:col-span-5">
-              <PhoneMockup className="mx-auto max-w-[210px] sm:max-w-[250px]">
+              <PhoneMockup className="mx-auto !w-[216px] !max-w-none sm:!w-[264px]">
               <iframe
                 src={personalizedDemoUrl}
                 title={`Live Demo ${design.name}`}
-                className="h-full w-full border-0 bg-white"
+                className="absolute left-0 top-0 h-[768px] w-[384px] origin-top-left scale-50 border-0 bg-white sm:scale-[0.625]"
               />
             </PhoneMockup>
 
