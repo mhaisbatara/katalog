@@ -1,7 +1,13 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ArrowUpDown, RotateCcw, Search, SlidersHorizontal } from "lucide-react";
+import {
+  ArrowUpDown,
+  ChevronDown,
+  RotateCcw,
+  Search,
+  SlidersHorizontal,
+} from "lucide-react";
 import {
   CATEGORIES,
   DESIGNS,
@@ -69,7 +75,7 @@ export default function CatalogSection() {
         : "mt-5 grid grid-cols-2 gap-3.5 sm:gap-5 md:grid-cols-3 lg:grid-cols-4";
 
   return (
-    <section id="katalog" className="py-14 sm:py-20">
+    <section id="katalog" className="scroll-mt-14 py-12 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
         <div className="mx-auto max-w-2xl text-center">
@@ -86,9 +92,9 @@ export default function CatalogSection() {
         </div>
 
         {/* Filter & Search Bar */}
-        <div className="mt-8 space-y-4 rounded-3xl border border-slate-200/80 bg-white p-4 shadow-sm sm:p-5">
+        <div className="mt-6 space-y-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-sm sm:mt-8 sm:space-y-4 sm:rounded-3xl sm:p-5">
           {/* Category Pills */}
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="-mx-0.5 flex flex-nowrap items-center gap-1.5 overflow-x-auto px-0.5 py-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:flex-wrap sm:gap-2 sm:overflow-visible sm:p-0">
             {CATEGORIES.map((category) => {
               const active = selectedCategory === category;
               return (
@@ -96,7 +102,7 @@ export default function CatalogSection() {
                   key={category}
                   type="button"
                   onClick={() => setSelectedCategory(category)}
-                  className={`rounded-full px-4 py-1.5 text-xs font-medium transition-all sm:text-sm ${
+                  className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-medium transition-all sm:px-4 sm:text-sm ${
                     active
                       ? "bg-slate-700 text-white shadow-sm"
                       : "bg-slate-100 text-slate-600 hover:bg-violet-50 hover:text-violet-700"
@@ -109,28 +115,28 @@ export default function CatalogSection() {
           </div>
 
           {/* Search, Price Range & Sort */}
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-12">
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-12 sm:gap-3">
             {/* Search */}
-            <div className="relative sm:col-span-6">
-              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <div className="relative col-span-2 sm:col-span-6">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400 sm:left-3.5" />
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Cari nama desain (mis. Botanical, Lavender)..."
+                placeholder="Cari nama desain..."
                 aria-label="Cari nama desain"
-                className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-4 text-sm text-slate-800 placeholder:text-slate-400 focus:border-violet-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-100"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2 pl-9 pr-3 text-xs text-slate-800 placeholder:text-slate-400 focus:border-violet-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-100 sm:py-2.5 sm:pl-10 sm:pr-4 sm:text-sm"
               />
             </div>
 
             {/* Price Filter */}
-            <div className="relative sm:col-span-3">
-              <SlidersHorizontal className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <div className="relative col-span-1 sm:col-span-3">
+              <SlidersHorizontal className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400 sm:left-3.5 sm:h-4 sm:w-4" />
               <select
                 value={priceRangeId}
                 onChange={(e) => setPriceRangeId(e.target.value)}
                 aria-label="Filter rentang harga"
-                className="w-full appearance-none rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-8 text-sm text-slate-700 focus:border-violet-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-100"
+                className="w-full appearance-none truncate rounded-xl border border-slate-200 bg-slate-50/70 py-2 pl-8 pr-7 text-xs text-slate-700 focus:border-violet-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-100 sm:py-2.5 sm:pl-10 sm:pr-8 sm:text-sm"
               >
                 {PRICE_RANGES.map((range) => (
                   <option key={range.id} value={range.id}>
@@ -138,23 +144,25 @@ export default function CatalogSection() {
                   </option>
                 ))}
               </select>
+              <ChevronDown className="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400 sm:right-3" />
             </div>
 
             {/* Sort */}
-            <div className="relative sm:col-span-3">
-              <ArrowUpDown className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <div className="relative col-span-1 sm:col-span-3">
+              <ArrowUpDown className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400 sm:left-3.5 sm:h-4 sm:w-4" />
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
                 aria-label="Urutkan desain"
-                className="w-full appearance-none rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-8 text-sm text-slate-700 focus:border-violet-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-100"
+                className="w-full appearance-none truncate rounded-xl border border-slate-200 bg-slate-50/70 py-2 pl-8 pr-7 text-xs text-slate-700 focus:border-violet-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-100 sm:py-2.5 sm:pl-10 sm:pr-8 sm:text-sm"
               >
                 {SORT_OPTIONS.map((option) => (
                   <option key={option.id} value={option.id}>
-                    Urutkan: {option.label}
+                    {option.label}
                   </option>
                 ))}
               </select>
+              <ChevronDown className="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400 sm:right-3" />
             </div>
           </div>
         </div>
